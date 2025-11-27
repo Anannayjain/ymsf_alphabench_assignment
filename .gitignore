@@ -10,7 +10,7 @@ __pycache__/
 
 # Ignore Results (The script regenerates them)
 results/
-
+ 
 # Ignore IDE settings
 .vscode/
 .DS_Store
