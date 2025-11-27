@@ -1,0 +1,16 @@
+# Ignore Data
+data/
+*.tar.gz
+*.csv
+
+# Ignore Python Environment and Cache
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Results (The script regenerates them)
+results/
+
+# Ignore IDE settings
+.vscode/
+.DS_Store
